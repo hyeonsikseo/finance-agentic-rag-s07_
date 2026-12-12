@@ -1,0 +1,43 @@
+{
+  "question": "하나은행 여신거래기본약관(가계용) 제7조 제2항의 사전 통지 기한은 며칠인가요?",
+  "cases": [
+    {
+      "effective_from": "2013-07-01",
+      "effective_to": "2024-10-16",
+      "answer_parts": [
+        "기한의 이익 상실일 ",
+        "3영업일 전까지입니다."
+      ],
+      "source": {
+        "chunk_id": "hana_credit_terms_2013#제7조#1",
+        "doc_id": "hana_credit_terms_2013",
+        "article": "제7조",
+        "page_start": 3,
+        "effective_from": "2013-07-01",
+        "issuer": "하나은행",
+        "doc_type": "약관",
+        "text": "기한의 이익상실일 3영업일전까지"
+      },
+      "origin": "data/chunks/chunks.jsonl:3270"
+    },
+    {
+      "effective_from": "2024-10-17",
+      "effective_to": "",
+      "answer_parts": [
+        "기한의 이익 상실일 ",
+        "7영업일 전까지입니다."
+      ],
+      "source": {
+        "chunk_id": "hana_credit_terms_2024#제7조#1",
+        "doc_id": "hana_credit_terms_2024",
+        "article": "제7조",
+        "page_start": 3,
+        "effective_from": "2024-10-17",
+        "issuer": "하나은행",
+        "doc_type": "약관",
+        "text": "기한의 이익 상실일 7영업일전까지"
+      },
+      "origin": "data/chunks/chunks.jsonl:3296"
+    }
+  ]
+}

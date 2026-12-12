@@ -1,0 +1,315 @@
+{
+ "n": 15,
+ "matched": 6,
+ "accuracy": 0.4,
+ "by_how": {
+  "계산 안 함": 6,
+  "기대값": 4,
+  "값이 다름": 3,
+  "계산 안 함이 정답": 2
+ },
+ "rows": [
+  {
+   "id": "C01",
+   "family": "savings_early_termination",
+   "form": "B",
+   "expected": {
+    "value": 0.875,
+    "unit": "%"
+   },
+   "got": null,
+   "unit": "%",
+   "tool": "savings_early_termination_rate",
+   "abstain_reason": "적용률(또는 차감률)을 문서에서 찾지 못했습니다.",
+   "matched": false,
+   "how": "계산 안 함",
+   "grade": "sufficient",
+   "retry_count": 0,
+   "answered": true,
+   "latency_ms": 52552,
+   "answer": "7개월 경과 시점은 **6개월 이상 ~ 9개월 미만** 구간에 해당하므로, **중도해지이자율은 “중도해지 기준이자율 × 50% × 경과월수 ÷ 계약월수”**입니다.  \n질문에 주신 가입 당시 **기본이자율 연 5.00%**를 중도해지 기준이자율로 보면, **계약월수 24개월, 경과월수 7개월**이므로\n\n- 계산: **5.00% × 50% × 7 ÷ 24 = 0.729166...%**\n- 소수 셋째자리까지 적용(소수 넷째자리에서 절사)하면 **연 0.729%**입니다.\n- 또한 중도해지 최저이자율은 **0.1%**이므로, 계산값인 *"
+  },
+  {
+   "id": "C02",
+   "family": "savings_early_termination",
+   "form": "B",
+   "expected": {
+    "value": 0.1,
+    "unit": "%"
+   },
+   "got": null,
+   "unit": null,
+   "tool": null,
+   "abstain_reason": null,
+   "matched": false,
+   "how": "계산 안 함",
+   "grade": "none",
+   "retry_count": 1,
+   "answered": false,
+   "latency_ms": 25238,
+   "answer": "문서에서 근거를 찾지 못했습니다. 질문을 조금 더 구체적으로 알려주시거나 상담 창구로 문의해 주세요."
+  },
+  {
+   "id": "C03",
+   "family": "savings_early_termination",
+   "form": "C",
+   "expected": {
+    "value": 0.5,
+    "unit": "%"
+   },
+   "got": null,
+   "unit": null,
+   "tool": null,
+   "abstain_reason": null,
+   "matched": false,
+   "how": "계산 안 함",
+   "grade": "insufficient",
+   "retry_count": 2,
+   "answered": true,
+   "latency_ms": 31911,
+   "answer": "질문에 주신 조건만으로는 **120일 경과 후 중도해지 시 적용되는 정확한 중도해지금리(연 %)** 를 산출할 수 없습니다.\n\n근거에는 카카오뱅크 정기예금의 **중도해지 시 “기본금리보다 낮은 중도해지금리”가 적용**된다고만 되어 있고, **예치기간별 중도해지금리 표**는 제시되어 있지 않습니다. 또한 질문에 적어주신 **기본금리 연 2.00%**도 근거 문서의 현재 기준 금리와 일치 여부를 확인할 수 없습니다.  \n따라서 확인된 내용은 **“만기일 전에 해지하면 중도해지금리가 적용되며, 최저 연 0.1%”** 까지입니다. [1]["
+  },
+  {
+   "id": "C04",
+   "family": "savings_interest_daily",
+   "form": "B",
+   "expected": {
+    "value": 97890,
+    "unit": "원"
+   },
+   "got": 97890,
+   "unit": "원",
+   "tool": "savings_maturity_interest",
+   "abstain_reason": null,
+   "matched": true,
+   "how": "기대값",
+   "grade": "insufficient",
+   "retry_count": 2,
+   "answered": true,
+   "latency_ms": 34566,
+   "answer": "세전 만기이자는 **97,890원(기준일: 2027-01-15 만기, 입금 12건)** 입니다.  \n제시된 설명서의 **입금건별 이자계산 산식**에 따라 계산된 결과로, 입금 12건의 일수 합계 2,382일을 적용해 합계 후 **원미만 절사**한 값입니다. 다만 이번 답변은 제공된 결정적 함수 결과를 그대로 사용했습니다. [1]"
+  },
+  {
+   "id": "C05",
+   "family": "deposit_interest",
+   "form": "compound",
+   "expected": {
+    "value": 304159,
+    "unit": "원"
+   },
+   "got": 304159,
+   "unit": "원",
+   "tool": "deposit_interest",
+   "abstain_reason": null,
+   "matched": true,
+   "how": "기대값",
+   "grade": "insufficient",
+   "retry_count": 2,
+   "answered": true,
+   "latency_ms": 33155,
+   "answer": "우리금융저축은행 회전정기예금의 **12개월, 연 3.0%, 1,000만원** 기준 이자는 아래와 같습니다.\n\n- **복리식(월단위) 세전 이자:** **304,159원**  \n  - 근거의 계산 결과를 그대로 사용했습니다. [1]\n\n- **단리식 세전 이자:** **300,000원**  \n  - 단리식 월단위 이자 계산식은 `원금 × 약정이율 × 1÷12`입니다.  \n  - 따라서 `10,000,000원 × 3.0% × 12/12 = 300,000원`입니다. [1]\n\n- **단리식 세후 이자:** **253,800원**  \n  - "
+  },
+  {
+   "id": "C06",
+   "family": "loan_prepayment_fee",
+   "form": "days_ratio",
+   "expected": {
+    "value": 466666,
+    "unit": "원"
+   },
+   "got": 466666,
+   "unit": "원",
+   "tool": "prepayment_fee",
+   "abstain_reason": null,
+   "matched": true,
+   "how": "기대값",
+   "grade": "sufficient",
+   "retry_count": 0,
+   "answered": true,
+   "latency_ms": 11657,
+   "answer": "하나은행 주택담보대출의 예시 기준으로, **1억원을 2년 후 중도상환**할 때 중도상환해약금은 **466,666원**입니다.  \n**윤년인 경우에는 467,518원**입니다. [1][3][4]\n\n근거상 계산식은 **중도상환대출금액 × 약정율 × (대출잔여일수 ÷ 대출기간)**이며, 예시로 **1억원 × 1.4% × [365(윤년은 366) ÷ 1,095(윤년은 1,096)]**로 안내돼 있습니다. [1][2]"
+  },
+  {
+   "id": "C07",
+   "family": "loan_delinquency_interest",
+   "form": "monthly_example",
+   "expected": {
+    "value": 803333,
+    "unit": "원"
+   },
+   "got": 0,
+   "unit": "원",
+   "tool": "delinquency_interest",
+   "abstain_reason": null,
+   "matched": false,
+   "how": "값이 다름",
+   "grade": "sufficient",
+   "retry_count": 1,
+   "answered": true,
+   "latency_ms": 22248,
+   "answer": "제시된 근거만으로는 **정확한 연체이자 금액을 산출할 수 없습니다.** 다만 근거에는 **이자를 제때 내지 않은 경우, 이자 납입일 다음날부터 1개월까지는 약정이자에 연체이자가 적용되고, 1개월이 경과하면 원금에 연체이자율을 적용**한다고 되어 있습니다. 또한 연체이자율은 **대출이자율 5% + 연체가산이자율 3% = 연 8%**입니다.  \n따라서 **연체 후 2개월 시점에 납부하는 경우**에는 근거상 **1개월분은 미납이자 50만원에 대해, 그 이후 1개월분은 원금 1억 2천만원에 대해** 계산하는 예시가 제시되어 있으나, 질문에"
+  },
+  {
+   "id": "C08",
+   "family": "card_overseas_charge",
+   "form": "three_term",
+   "expected": {
+    "value": 1417500,
+    "unit": "원"
+   },
+   "got": 1417500,
+   "unit": "원",
+   "tool": "card_overseas_charge",
+   "abstain_reason": null,
+   "matched": true,
+   "how": "기대값",
+   "grade": "insufficient",
+   "retry_count": 2,
+   "answered": true,
+   "latency_ms": 31733,
+   "answer": "원화 청구금액은 **1,417,500원**입니다.  \n산출 기준은 **US$1,000 × 전신환매도율 1,400원/달러(기준일은 근거에 없음)**, 여기에 **국제브랜드 수수료 1.0%**와 **해외서비스 수수료 0.25%**를 더한 금액입니다. 다만, **전신환매도율의 적용 기준일은 제공된 근거에 명시되어 있지 않습니다**. [1][2]"
+  },
+  {
+   "id": "C09",
+   "family": "loan_prepayment_fee",
+   "form": "ratio_with_waiver_option",
+   "expected": {
+    "value": 200000,
+    "unit": "원"
+   },
+   "got": 400000,
+   "unit": "원",
+   "tool": "prepayment_fee",
+   "abstain_reason": null,
+   "matched": false,
+   "how": "값이 다름",
+   "grade": "sufficient",
+   "retry_count": 0,
+   "answered": true,
+   "latency_ms": 11258,
+   "answer": "질문 조건(대출금 2억원, 중도상환 1억원, 2년 후 상환, 중도상환수수료율 0.6%, 부과기간 3년)을 기준으로 보면:\n\n- **면제옵션 없음**: **400,000원**  \n- **50% 면제형**: **0원**  \n  - 2억원의 50%인 1억원까지는 중도상환수수료가 면제되므로, 1억원 상환은 전액 면제입니다.\n- **매년 10% 갱신형**: **200,000원**  \n  - 2억원의 10%인 2천만원은 면제, 나머지 8천만원에만 수수료가 부과됩니다.  \n  - 따라서 수수료는 8천만원 기준으로 계산됩니다.\n\n참고로, 근거문서"
+  },
+  {
+   "id": "C10",
+   "family": "range_answer",
+   "form": "disclosure_range",
+   "expected": {
+    "value": "연 5.60~19.95% (신용점수 구간별 범위)",
+    "unit": "range"
+   },
+   "got": null,
+   "unit": null,
+   "tool": null,
+   "abstain_reason": "이 값은 약관·설명서에 없고 산출방법서 등 비공개 문서에 있습니다. 해당 금융회사 확인이 필요합니다.",
+   "matched": true,
+   "how": "계산 안 함이 정답",
+   "grade": "sufficient",
+   "retry_count": 0,
+   "answered": true,
+   "latency_ms": 10805,
+   "answer": "KB국민카드의 **일부결제금액이월약정(리볼빙) 수수료율**은 공시 기준으로 다음과 같습니다.\n\n- **결제성 리볼빙**: **14.68% ~ 19.61% (연%)**  \n  - 구성요소로 보면 **운영가격 14.68% ~ 19.61% (연%)**입니다.\n- **대출성 리볼빙**: **3.12% ~ 96.41% (연%)**로 보이지만, 이는 **수수료 등 수입비율 구간표**로 표시된 값입니다.\n- 별도 표의 **수수료 등 수입비율(연%)**에는  \n  - **결제성 리볼빙: 17.38% (2026년 2/4분기 기준)**  \n  - *"
+  },
+  {
+   "id": "C11",
+   "family": "card_delinquency_rate",
+   "form": "cap",
+   "expected": {
+    "value": 20.0,
+    "unit": "%"
+   },
+   "got": null,
+   "unit": null,
+   "tool": null,
+   "abstain_reason": "질문에 값이 없어(principal) 계산하지 않았습니다. 금액과 기간을 알려주시면 계산해 드립니다.",
+   "matched": false,
+   "how": "계산 안 함",
+   "grade": "sufficient",
+   "retry_count": 1,
+   "answered": true,
+   "latency_ms": 22912,
+   "answer": "KB국민카드의 **할부수수료율이 18%인 경우**, 연체이자율은 **21.00%~23.00% (연이율, 기준일: 공시 기준일에 따른 약정금리 구간)**로 보입니다.  \n근거상 연체이자율은 **정상이자율(약정이율) + 3%p**이고, **18% 이상~23% 미만** 구간의 연체이자율이 적용되기 때문입니다. 다만 제공된 근거에는 **할부수수료율 18%에 대한 정확한 단일값**이 직접 표기되어 있지 않아, 해당 구간 기준으로만 확인 가능합니다. [1][2]"
+  },
+  {
+   "id": "C12",
+   "family": "silson_copay",
+   "form": "outpatient_deductible",
+   "expected": {
+    "value": 32000,
+    "unit": "원"
+   },
+   "got": 0,
+   "unit": "원",
+   "tool": "silson_outpatient_payout",
+   "abstain_reason": null,
+   "matched": false,
+   "how": "값이 다름",
+   "grade": "insufficient",
+   "retry_count": 2,
+   "answered": true,
+   "latency_ms": 35129,
+   "answer": "현행 **기본형 급여(통원)** 기준으로는, 통원 1회당 **실제로 부담한 급여 본인부담금에서 공제금액을 뺀 금액**을 보상합니다. 상급종합병원·종합병원 외래의 공제금액은 **2만원과 보장대상 의료비의 20% 중 큰 금액**입니다. 다만, 질문에 주신 계산 결과(결정적 함수) 기준으로는 **의원 외래 25,000원은 보험금 0원**으로 제시되어 있습니다. [2]\n\n질문에 포함된 두 사례 중, **의원 외래 25,000원(본인부담률 30%)**에 대해서는 제공된 계산 결과에 따라 **0원**입니다. [2]\n\n다만, **상급종합병원 외"
+  },
+  {
+   "id": "C13",
+   "family": "silson_copay",
+   "form": "noncovered",
+   "expected": {
+    "value": 105000,
+    "unit": "원"
+   },
+   "got": null,
+   "unit": null,
+   "tool": null,
+   "abstain_reason": "이 값은 약관·설명서에 없고 산출방법서 등 비공개 문서에 있습니다. 해당 금융회사 확인이 필요합니다.",
+   "matched": false,
+   "how": "계산 안 함",
+   "grade": "insufficient",
+   "retry_count": 2,
+   "answered": true,
+   "latency_ms": 31810,
+   "answer": "질문하신 금액은 **비급여 표준약관의 보상률과 공제 방식**으로 계산해야 합니다. 다만, **중증 비급여(특별약관1)**와 **비중증 비급여(특별약관2)**의 정확한 보상률/공제 규정은 제시된 근거에 모두 나오지 않아, **현 자료만으로는 두 특약 모두에 대해 정확한 보험금액을 확정할 수 없습니다.** 확인된 범위만 말씀드리면 아래와 같습니다.\n\n- **질병 비급여 입원 의료비**: 본인이 실제 부담한 비급여 의료비의 **70%**를 보상합니다. 단, 비급여 병실료는 제외입니다.  \n- **질병 비급여 통원 의료비**: 통원 1회당"
+  },
+  {
+   "id": "C14",
+   "family": "cancer_benefit",
+   "form": "reduction_and_waiver",
+   "expected": {
+    "value": 15000000,
+    "unit": "원"
+   },
+   "got": null,
+   "unit": null,
+   "tool": null,
+   "abstain_reason": null,
+   "matched": false,
+   "how": "계산 안 함",
+   "grade": "none",
+   "retry_count": 0,
+   "answered": false,
+   "latency_ms": 12791,
+   "answer": "문서에서 근거를 찾지 못했습니다. 질문을 조금 더 구체적으로 알려주시거나 상담 창구로 문의해 주세요."
+  },
+  {
+   "id": "C15",
+   "family": "abstain",
+   "form": "surrender_value",
+   "expected": {
+    "value": null,
+    "unit": "abstain"
+   },
+   "got": null,
+   "unit": null,
+   "tool": null,
+   "abstain_reason": null,
+   "matched": true,
+   "how": "계산 안 함이 정답",
+   "grade": "none",
+   "retry_count": 2,
+   "answered": false,
+   "latency_ms": 28972,
+   "answer": "문서에서 근거를 찾지 못했습니다. 질문을 조금 더 구체적으로 알려주시거나 상담 창구로 문의해 주세요."
+  }
+ ],
+ "generated_at": "2026-10-10T02:22:12+00:00",
+ "llm": "openai:gpt-5.4-mini"
+}

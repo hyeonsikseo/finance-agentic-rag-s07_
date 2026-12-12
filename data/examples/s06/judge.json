@@ -1,0 +1,225 @@
+{
+ "n": 20,
+ "n_scored": 17,
+ "n_refused": 3,
+ "mean_total": 4.059,
+ "mean_by_item": {
+  "basis_match": 2.0,
+  "numeric_ok": 1.529,
+  "no_extra_claim": 0.529
+ },
+ "full_marks": 2,
+ "by_type": {
+  "상품명조건형": {
+   "n": 6,
+   "mean_total": 4.5,
+   "basis_match": 2.0,
+   "numeric_ok": 1.667,
+   "no_extra_claim": 0.833
+  },
+  "조항번호형": {
+   "n": 6,
+   "mean_total": 3.833,
+   "basis_match": 2.0,
+   "numeric_ok": 1.667,
+   "no_extra_claim": 0.167
+  },
+  "표수치형": {
+   "n": 5,
+   "mean_total": 3.8,
+   "basis_match": 2.0,
+   "numeric_ok": 1.2,
+   "no_extra_claim": 0.6
+  }
+ },
+ "rows": [
+  {
+   "id": "S01",
+   "type": "조항번호형",
+   "answered": true,
+   "basis_match": 2,
+   "numeric_ok": 2,
+   "no_extra_claim": 0,
+   "total": 4,
+   "reason": "제31조·제35조 근거를 인용해 정답 요지를 맞췄으나, 제32조·제33조·제34조·제36조·제38조·제47조까지 추가로 언급해 인용 범위를 벗어난 주장(일반론 포함)이 섞였습니다."
+  },
+  {
+   "id": "S02",
+   "type": "조항번호형",
+   "answered": true,
+   "basis_match": 2,
+   "numeric_ok": 2,
+   "no_extra_claim": 0,
+   "total": 4,
+   "reason": "제34조 근거 청크를 인용해 정답 요지와 일치하므로 basis_match는 2, 수치·단위가 없어 numeric_ok는 2입니다. 다만 다른 조항의 표현을 덧붙이며 근거 밖 일반 설명을 포함해 no_extra_claim은 0입니다."
+  },
+  {
+   "id": "S03",
+   "type": "조항번호형",
+   "answered": true,
+   "basis_match": 2,
+   "numeric_ok": 0,
+   "no_extra_claim": 0,
+   "total": 2,
+   "reason": "제7조 제2항의 기준은 7영업일 전인데 답변은 3영업일 전으로 달라 수치가 틀렸고, 제7조 제2항 범위를 넘어 기한의 이익 상실 시점에 대한 추가 진술도 포함했습니다."
+  },
+  {
+   "id": "S04",
+   "type": "조항번호형",
+   "answered": false
+  },
+  {
+   "id": "S05",
+   "type": "조항번호형",
+   "answered": false
+  },
+  {
+   "id": "S06",
+   "type": "조항번호형",
+   "answered": true,
+   "basis_match": 2,
+   "numeric_ok": 2,
+   "no_extra_claim": 0,
+   "total": 4,
+   "reason": "제7조 청약철회 기간은 정확히 맞췄지만, 진단계약·1년 미만·전문보험계약자 예외는 질문/근거 범위를 넘어선 추가 주장입니다."
+  },
+  {
+   "id": "S07",
+   "type": "조항번호형",
+   "answered": true,
+   "basis_match": 2,
+   "numeric_ok": 2,
+   "no_extra_claim": 1,
+   "total": 5,
+   "reason": "제6조 인용으로 1년 미만 시 50% 지급을 맞게 답했으나, 별표1 1,000만원 기준 설명 등 질문 범위를 벗어난 일반 설명이 섞였다."
+  },
+  {
+   "id": "S08",
+   "type": "조항번호형",
+   "answered": true,
+   "basis_match": 2,
+   "numeric_ok": 2,
+   "no_extra_claim": 0,
+   "total": 4,
+   "reason": "제19조 제1항 근거를 정확히 인용했지만, 보험회사 임직원 준용 등 질문 범위를 벗어난 추가 주장과 다른 조문 인용이 섞여 있다."
+  },
+  {
+   "id": "S09",
+   "type": "상품명조건형",
+   "answered": true,
+   "basis_match": 2,
+   "numeric_ok": 2,
+   "no_extra_claim": 2,
+   "total": 6,
+   "reason": "정답 근거 청크를 인용했고, 산업기능요원이 가입대상이 아님을 근거 범위 내에서만 답했습니다."
+  },
+  {
+   "id": "S10",
+   "type": "상품명조건형",
+   "answered": true,
+   "basis_match": 2,
+   "numeric_ok": 2,
+   "no_extra_claim": 0,
+   "total": 4,
+   "reason": "계약기간과 월 저축한도는 정답과 일치하고 수치도 맞지만, 답변에 ‘한 은행의 월 저축한도는 최대 30만원’이라는 정답 범위 밖의 추가 주장이 포함되어 있습니다."
+  },
+  {
+   "id": "S11",
+   "type": "상품명조건형",
+   "answered": true,
+   "basis_match": 2,
+   "numeric_ok": 2,
+   "no_extra_claim": 0,
+   "total": 4,
+   "reason": "계약기간·가입금액은 정답과 일치하고 관련 본문 청크를 인용했으나, 매주 저축한도·최대 납입 가능액은 질문 범위를 벗어난 문서 정보 없는 추가 주장이다."
+  },
+  {
+   "id": "S12",
+   "type": "상품명조건형",
+   "answered": true,
+   "basis_match": 2,
+   "numeric_ok": 2,
+   "no_extra_claim": 1,
+   "total": 5,
+   "reason": "정답인 100만원 이상을 gold 청크가 포함된 본문에서 인용해 근거 일치는 충족했고, 수치와 기준일은 맞지만 단위·기준일을 함께 썼으며 일부 일반론적 표현이 섞여 근거 범위를 완전히 벗어나지 않았으나 인용 외 표기가 있어 1점입니다."
+  },
+  {
+   "id": "S13",
+   "type": "상품명조건형",
+   "answered": true,
+   "basis_match": 2,
+   "numeric_ok": 2,
+   "no_extra_claim": 2,
+   "total": 6,
+   "reason": "정답 요지인 ‘만 14세 이상의 실명의 개인’이 제3조 1항 근거와 일치하고, 제출 답변에는 문서 밖 추가 주장도 없음."
+  },
+  {
+   "id": "S14",
+   "type": "상품명조건형",
+   "answered": true,
+   "basis_match": 2,
+   "numeric_ok": 0,
+   "no_extra_claim": 0,
+   "total": 2,
+   "reason": "금리·수수료 면제 기준을 묻는 문항인데 답변은 만기 1개월 미만 면제라는 gold 요지를 직접 제시하지 못했고, 오히려 문서에 없는 ‘직접 기준은 없다’는 취지의 주장으로 벗어났습니다."
+  },
+  {
+   "id": "S20",
+   "type": "표수치형",
+   "answered": true,
+   "basis_match": 2,
+   "numeric_ok": 0,
+   "no_extra_claim": 0,
+   "total": 2,
+   "reason": "금리/수치가 정답과 다르며, 인지세·고객부담 금액이 모두 오답입니다."
+  },
+  {
+   "id": "S21",
+   "type": "표수치형",
+   "answered": false
+  },
+  {
+   "id": "S22",
+   "type": "표수치형",
+   "answered": true,
+   "basis_match": 2,
+   "numeric_ok": 0,
+   "no_extra_claim": 2,
+   "total": 4,
+   "reason": "기준일은 맞지만 수수료율 범위 5.60~19.95%가 정답 3.90~18.90%와 달라 값이 틀림. 인용 청크는 gold 문서를 포함해 근거 일치는 충족."
+  },
+  {
+   "id": "S23",
+   "type": "표수치형",
+   "answered": true,
+   "basis_match": 2,
+   "numeric_ok": 2,
+   "no_extra_claim": 0,
+   "total": 4,
+   "reason": "정답 요지인 약정이율×55%를 정확히 제시했고 인용 청크도 포함됐으나, ‘회전시점/가입조건에 따라 달라질 수 있다’는 문장은 답변 범위를 벗어난 일반론이다."
+  },
+  {
+   "id": "S24",
+   "type": "표수치형",
+   "answered": true,
+   "basis_match": 2,
+   "numeric_ok": 2,
+   "no_extra_claim": 0,
+   "total": 4,
+   "reason": "아멕스 1.4%라는 수치와 근거 청크는 맞지만, 제출 답변이 해외이용 국제브랜드 수수료가 아니라 ‘가맹점이용 및 단기카드대출’ 항목이라고 설명해 질문 범위 밖의 다른 근거를 끌어와 진술했습니다."
+  },
+  {
+   "id": "S25",
+   "type": "표수치형",
+   "answered": true,
+   "basis_match": 2,
+   "numeric_ok": 2,
+   "no_extra_claim": 1,
+   "total": 5,
+   "reason": "정답 수치와 근거 청크가 맞지만, 답변에 '대출이자율 + 연체기간별 연체가산이자율' 같은 일반 설명이 추가되어 인용 범위 밖의 진술이 섞였습니다."
+  }
+ ],
+ "generated_at": "2026-10-07T19:23:41+00:00",
+ "llm": "openai:gpt-5.4-mini",
+ "source": "results/agentic.json"
+}

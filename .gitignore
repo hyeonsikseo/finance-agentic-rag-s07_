@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+.DS_Store
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+
+# 원본 문서. 저작권 때문에 저장소에 넣지 않습니다
+data/raw/
+data/download_report.json
+
+# 문서 본문이 들어 있어 같은 이유로 넣지 않습니다
+data/chunks/
+data/ocr_cache/
+data/repair_cache/
+data/bm25_cache/
+
+# 3회차. 크거나 각자 만드는 것
+models/
+data/embeddings/
+data/qdrant_local/
+
+logs/

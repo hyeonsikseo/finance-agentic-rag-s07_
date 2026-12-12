@@ -1,0 +1,1280 @@
+{
+ "pipeline": "agentic",
+ "generated_at": "2026-10-07T19:21:14+00:00",
+ "n": 40,
+ "llm": "openai:gpt-5.4-mini",
+ "overall": {
+  "latency_ms_avg": 17312.4,
+  "latency_ms_p95": 33770.7
+ },
+ "rows": [
+  {
+   "id": "S01",
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "input_tokens": 3450,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 1792
+     },
+     "output_tokens": 233,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 3683
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 2243,
+     "output_tokens": 184,
+     "total_tokens": 2427,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 1792
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   },
+   "latency_ms": 36822.8,
+   "retry_count": 0
+  },
+  {
+   "id": "S02",
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "input_tokens": 2799,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 140,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 2939
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 4029,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 175,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 4204
+    }
+   },
+   "latency_ms": 9491.5,
+   "retry_count": 0
+  },
+  {
+   "id": "S03",
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "input_tokens": 4653,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 190,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 4843
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 3430,
+     "output_tokens": 113,
+     "total_tokens": 3543,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   },
+   "latency_ms": 11273.9,
+   "retry_count": 0
+  },
+  {
+   "id": "S04",
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "input_tokens": 5772,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 411,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 6183
+    }
+   },
+   "latency_ms": 16796.2,
+   "retry_count": 1
+  },
+  {
+   "id": "S05",
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "input_tokens": 12136,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 2816
+     },
+     "output_tokens": 584,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 12720
+    }
+   },
+   "latency_ms": 25147.9,
+   "retry_count": 2
+  },
+  {
+   "id": "S06",
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "input_tokens": 4409,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 198,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 4607
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 3233,
+     "output_tokens": 111,
+     "total_tokens": 3344,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   },
+   "latency_ms": 9187.0,
+   "retry_count": 0
+  },
+  {
+   "id": "S07",
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "input_tokens": 4809,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 166,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 4975
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 3604,
+     "output_tokens": 150,
+     "total_tokens": 3754,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   },
+   "latency_ms": 10613.0,
+   "retry_count": 0
+  },
+  {
+   "id": "S08",
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "input_tokens": 3529,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 251,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 3780
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 2342,
+     "output_tokens": 174,
+     "total_tokens": 2516,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   },
+   "latency_ms": 9881.6,
+   "retry_count": 0
+  },
+  {
+   "id": "S09",
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "input_tokens": 9796,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 2816
+     },
+     "output_tokens": 526,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 10322
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 3726,
+     "output_tokens": 123,
+     "total_tokens": 3849,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   },
+   "latency_ms": 18024.9,
+   "retry_count": 1
+  },
+  {
+   "id": "S10",
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "input_tokens": 4934,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 185,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 5119
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 3764,
+     "output_tokens": 97,
+     "total_tokens": 3861,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   },
+   "latency_ms": 11023.0,
+   "retry_count": 0
+  },
+  {
+   "id": "S11",
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "input_tokens": 4791,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 151,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 4942
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 3629,
+     "output_tokens": 98,
+     "total_tokens": 3727,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   },
+   "latency_ms": 8364.1,
+   "retry_count": 0
+  },
+  {
+   "id": "S12",
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "input_tokens": 4261,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 126,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 4387
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 6979,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 99,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 7078
+    }
+   },
+   "latency_ms": 9620.8,
+   "retry_count": 0
+  },
+  {
+   "id": "S13",
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "input_tokens": 2018,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 158,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 2176
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 852,
+     "output_tokens": 33,
+     "total_tokens": 885,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   },
+   "latency_ms": 7462.4,
+   "retry_count": 0
+  },
+  {
+   "id": "S14",
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "input_tokens": 14679,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 5632
+     },
+     "output_tokens": 693,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 15372
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 8195,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 342,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 8537
+    }
+   },
+   "latency_ms": 37442.5,
+   "retry_count": 2
+  },
+  {
+   "id": "S15",
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "input_tokens": 9648,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 2816
+     },
+     "output_tokens": 519,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 10167
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 3605,
+     "output_tokens": 114,
+     "total_tokens": 3719,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   },
+   "latency_ms": 20106.6,
+   "retry_count": 1
+  },
+  {
+   "id": "S16",
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "input_tokens": 5245,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 339,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 5584
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 4008,
+     "output_tokens": 124,
+     "total_tokens": 4132,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   },
+   "latency_ms": 11418.5,
+   "retry_count": 0
+  },
+  {
+   "id": "S17",
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "input_tokens": 2220,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 138,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 2358
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 1042,
+     "output_tokens": 52,
+     "total_tokens": 1094,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   },
+   "latency_ms": 7568.0,
+   "retry_count": 0
+  },
+  {
+   "id": "S18",
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "input_tokens": 4933,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 263,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 5196
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 3719,
+     "output_tokens": 407,
+     "total_tokens": 4126,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   },
+   "latency_ms": 11592.4,
+   "retry_count": 0
+  },
+  {
+   "id": "S19",
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "input_tokens": 3525,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 162,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 3687
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 2327,
+     "output_tokens": 45,
+     "total_tokens": 2372,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   },
+   "latency_ms": 9293.2,
+   "retry_count": 0
+  },
+  {
+   "id": "S20",
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "input_tokens": 14439,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 2816
+     },
+     "output_tokens": 691,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 15130
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 3557,
+     "output_tokens": 63,
+     "total_tokens": 3620,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   },
+   "latency_ms": 30284.9,
+   "retry_count": 2
+  },
+  {
+   "id": "S21",
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "input_tokens": 5180,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 207,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 5387
+    }
+   },
+   "latency_ms": 9505.2,
+   "retry_count": 0
+  },
+  {
+   "id": "S22",
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "input_tokens": 15960,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 7680
+     },
+     "output_tokens": 784,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 16744
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 9061,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 129,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 9190
+    }
+   },
+   "latency_ms": 32100.7,
+   "retry_count": 2
+  },
+  {
+   "id": "S23",
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "input_tokens": 4416,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 183,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 4599
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 3226,
+     "output_tokens": 104,
+     "total_tokens": 3330,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   },
+   "latency_ms": 12300.2,
+   "retry_count": 0
+  },
+  {
+   "id": "S24",
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "input_tokens": 5129,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 136,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 5265
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 8699,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 152,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 8851
+    }
+   },
+   "latency_ms": 11006.9,
+   "retry_count": 0
+  },
+  {
+   "id": "S25",
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "input_tokens": 4961,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 189,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 5150
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 8265,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 319,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 8584
+    }
+   },
+   "latency_ms": 11015.5,
+   "retry_count": 0
+  },
+  {
+   "id": "S26",
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "input_tokens": 4573,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 246,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 4819
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 3377,
+     "output_tokens": 259,
+     "total_tokens": 3636,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   },
+   "latency_ms": 10160.1,
+   "retry_count": 0
+  },
+  {
+   "id": "S27",
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "input_tokens": 2796,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 384,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 3180
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 1598,
+     "output_tokens": 591,
+     "total_tokens": 2189,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   },
+   "latency_ms": 12171.8,
+   "retry_count": 0
+  },
+  {
+   "id": "S28",
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "input_tokens": 1911,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 185,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 2096
+    }
+   },
+   "latency_ms": 16696.2,
+   "retry_count": 0
+  },
+  {
+   "id": "S29",
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "input_tokens": 4928,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 214,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 5142
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 8277,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 267,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 8544
+    }
+   },
+   "latency_ms": 12438.3,
+   "retry_count": 0
+  },
+  {
+   "id": "S30",
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "input_tokens": 14268,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 5632
+     },
+     "output_tokens": 810,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 15078
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 7985,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 357,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 8342
+    }
+   },
+   "latency_ms": 31385.4,
+   "retry_count": 2
+  },
+  {
+   "id": "S31",
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "input_tokens": 9812,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 2816
+     },
+     "output_tokens": 812,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 10624
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 8501,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 546,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 9047
+    }
+   },
+   "latency_ms": 25048.3,
+   "retry_count": 1
+  },
+  {
+   "id": "S32",
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "input_tokens": 4950,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 216,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 5166
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 8381,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 208,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 8589
+    }
+   },
+   "latency_ms": 16609.2,
+   "retry_count": 0
+  },
+  {
+   "id": "S33",
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "input_tokens": 5043,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 287,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 5330
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 8435,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 382,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 8817
+    }
+   },
+   "latency_ms": 17086.8,
+   "retry_count": 0
+  },
+  {
+   "id": "S34",
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "input_tokens": 14658,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 5632
+     },
+     "output_tokens": 870,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 15528
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 8230,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 246,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 8476
+    }
+   },
+   "latency_ms": 33009.6,
+   "retry_count": 2
+  },
+  {
+   "id": "S35",
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "input_tokens": 4940,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 263,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 5203
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 8297,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 534,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 8831
+    }
+   },
+   "latency_ms": 13359.4,
+   "retry_count": 0
+  },
+  {
+   "id": "S36",
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "input_tokens": 5646,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 268,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 5914
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 9741,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 685,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 10426
+    }
+   },
+   "latency_ms": 12602.0,
+   "retry_count": 0
+  },
+  {
+   "id": "S37",
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "input_tokens": 4175,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 234,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 4409
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 6741,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 193,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 6934
+    }
+   },
+   "latency_ms": 17104.7,
+   "retry_count": 0
+  },
+  {
+   "id": "S38",
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "input_tokens": 9207,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 601,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 9808
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 3470,
+     "output_tokens": 289,
+     "total_tokens": 3759,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   },
+   "latency_ms": 23052.5,
+   "retry_count": 1
+  },
+  {
+   "id": "S39",
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "input_tokens": 14179,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 4608
+     },
+     "output_tokens": 673,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 14852
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 8313,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 254,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 8567
+    }
+   },
+   "latency_ms": 30658.4,
+   "retry_count": 2
+  },
+  {
+   "id": "S40",
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "input_tokens": 13755,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 2816
+     },
+     "output_tokens": 547,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 14302
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 7577,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_tokens": 192,
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 7769
+    }
+   },
+   "latency_ms": 33770.7,
+   "retry_count": 2
+  }
+ ]
+}
